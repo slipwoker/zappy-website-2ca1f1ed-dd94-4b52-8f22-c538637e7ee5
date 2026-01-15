@@ -1,0 +1,61 @@
+# ייעוץ תוספים אקספרס — Generative Engine Optimization Map
+
+> A בריאות ותזונה business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-2ca1f1ed.zappy5.app
+גלו שירותי התאמת תוספי תזונה אישית מקצועיים שמביאים תוצאות אמיתיות. צרו קשר עוד היום לייעוץ ללא עלות!
+
+### שירותים
+https://-2ca1f1ed.zappy5.app/services
+גלו את מגוון שירותי ייעוץ תוספי תזונה מותאם אישית שלנו. התאמת תוספים, ארגון ומעקב - הכל במקום אחד!
+
+### אודות
+https://-2ca1f1ed.zappy5.app/about
+למדו על המומחיות שלנו בהתאמת תוספי תזונה אישית והגישה הייחודית שלנו לבריאות ותזונה. הצטרפו למאות לקוחות מרוצים!
+
+### צור קשר
+https://-2ca1f1ed.zappy5.app/contact
+צרו קשר עוד היום לקבלת ייעוץ ראשוני ללא עלות. אנחנו כאן לענות על כל שאלה ולעזור לכם להתחיל את המסע לבריאות טובה יותר!
+
+## Legal & Policy
+
+### Privacy Policy
+https://-2ca1f1ed.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-2ca1f1ed.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-2ca1f1ed.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About ייעוץ תוספים אקספרס
+ייעוץ תוספים אקספרס is a business in the בריאות ותזונה industry.
+
+## Services/Products
+- התאמת תוספי תזונה מותאמת אישית
+- ארגון ומעקב אחר תוספי תזונה
+
+## Target Audience
+אנשים שלוקחים תוספי תזונה אבל רוצים שיהיה להם סדר
+
+## Industry
+בריאות ותזונה
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-2ca1f1ed.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-2ca1f1ed.zappy5.app/robots.txt
